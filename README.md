@@ -1,6 +1,6 @@
-# Sama Buku — CV Arunika Sama Karya
+# Arunika Sama Karya — CV Arunika Sama Karya
 
-Website company profile penerbit buku dengan katalog dan admin CRUD.
+Website company profile CV Arunika Sama Karya: penerbitan buku, layanan psikologi, dan event, dengan admin CRUD.
 
 ## Jalankan secara lokal
 
